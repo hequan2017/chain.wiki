@@ -148,11 +148,6 @@ docker  exec  -it   chain /bin/bash
 ```
 
 
-###   截图
-![DEMO](static/demo/1.png)
-![DEMO](static/demo/2.png)
-![DEMO](static/demo/3.png)
-![DEMO](static/demo/4.png)
 
 ---
 ### 作者
